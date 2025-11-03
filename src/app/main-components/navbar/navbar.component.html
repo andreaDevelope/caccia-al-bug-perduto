@@ -1,0 +1,66 @@
+<nav class="navbar navbar-expand-lg">
+  <div class="container-fluid">
+    <div class="d-flex align-items-center">
+      <a class="navbar-brand text-white" routerLink="">
+        <img src="logo_1.png" height="50px"
+      /></a>
+      <h1 class="text-white pt-2">LA CACCIA AL BUG PERDUTO</h1>
+    </div>
+    <button
+      (click)="toggleMenu()"
+      class="navbar-toggler"
+      type="button"
+      data-bs-toggle="collapse"
+      data-bs-target="#navbarScroll"
+      aria-controls="navbarScroll"
+      aria-expanded="false"
+      aria-label="Toggle navigation"
+    >
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div
+      class="navbar-collapse"
+      [ngClass]="isMenuOpen ? 'collapsed' : 'collapse'"
+      id="navbarScroll"
+    >
+      <ul class="navbar-nav ms-auto my-2 my-lg-0">
+        <li class="nav-item" *ngIf="!isLogged">
+          <a class="nav-link text-white pointer" routerLink="">Welcome</a>
+        </li>
+        <li class="nav-item" *ngIf="!isLogged">
+          <a class="nav-link text-white pointer" routerLink="/login"> login</a>
+        </li>
+        <li class="nav-item" *ngIf="!isLogged">
+          <a class="nav-link text-white pointer" routerLink="/register">
+            sign-up</a
+          >
+        </li>
+        <li class="nav-item" *ngIf="isLogged">
+          <a class="nav-link text-white pointer" routerLink="/home">Home</a>
+        </li>
+        <li class="nav-item" *ngIf="isLogged">
+          <a class="nav-link text-white pointer" routerLink="/classifica"
+            >Classifica</a
+          >
+        </li>
+
+        <li class="nav-item" *ngIf="isLogged">
+          <a class="nav-link text-white pointer" (click)="logout()">
+            <i class="fa-solid fa-right-from-bracket"></i> logout</a
+          >
+        </li>
+
+        <div class="d-flex align-items-center">
+          <div class="flex-shrink-0 dropdown">
+            <a
+              routerLink=""
+              class="d-block link-body-emphasis text-decoration-none"
+              aria-expanded="false"
+            >
+            </a>
+          </div>
+        </div>
+      </ul>
+    </div>
+  </div>
+</nav>

@@ -1,0 +1,44 @@
+{
+  "users": [
+    {
+      "email": "gianmarco@pirata.it",
+      "password": "$2a$10$xxaCuiO1yBWD9y07JikMq.T/5N1Mp/o8Gg/1DTaVOD.qgFY1zzU..",
+      "nome": "Gianmarco",
+      "cognome": "Arzanese",
+      "username": "Zanes",
+      "score": 100,
+      "src": "/pappagalli/spada-cappellopirata-cintura.png",
+      "id": 1
+    },
+    {
+      "email": "federico@pirata.it",
+      "password": "$2a$10$En69L6QV8AYpTXWv2psRfeukh2UxM5lt95W/q8HPZx0pdFpI080J.",
+      "nome": "Federico",
+      "cognome": "Pera",
+      "username": "PeraFed",
+      "score": 0,
+      "src": "/pappagalli/init.png",
+      "id": 2
+    },
+    {
+      "email": "andrea@andrea",
+      "password": "$2a$10$JrvnM46EpFtjCWQyWdS9j.HZVZWKAWgnciZ0Xwu0/vwVrQW5X1UAO",
+      "nome": "andrea",
+      "cognome": "andrea",
+      "username": "andrea",
+      "score": 91,
+      "src": "/pappagalli/cintura-spada2.png",
+      "id": 3
+    },
+    {
+      "email": "aaaaaaa@a",
+      "password": "$2a$10$l4aPxVLBHxuXj2fBk0/k/OC0eHdZK0JenKLCV7M.vqtcxvd0qHx16",
+      "nome": "andrea",
+      "cognome": "c",
+      "username": "asdff",
+      "score": 0,
+      "src": "/pappagalli/spada-bandana.png",
+      "id": 4
+    }
+  ]
+}
